@@ -1,4 +1,4 @@
-[[Home]]
+[[Wiki Homepage|Home]]
 - [[Assignment 1]]
     - [[A1: Task 1]]
     - [[A1: Task 2]]
