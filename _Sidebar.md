@@ -1,6 +1,6 @@
-- [Assignment 1](A1 home)
-    - [Task 1](A1 task1)
-    - [Task 2](A1 task2)
-    - [Task 3](A1 task3)
-- [Assignment 2](A2 home)
-- [Assignment 3](A3 home)
+- [[Assignment 1]]
+    - [[A1: Task 1]]
+    - [[A1: Task 2]]
+    - [[A1: Task 3]]
+- [[Assignment 2]]
+- [[Assignment 3]]
