@@ -1,0 +1,1 @@
+Please run `git clone bestway:CSCC69_a2` to get the a2 repo!
